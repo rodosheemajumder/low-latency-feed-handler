@@ -104,4 +104,4 @@ private:
         level_it->second.erase(loc.it);
         if (level_it->second.empty()) book.erase(level_it);
     }
-}
+};
