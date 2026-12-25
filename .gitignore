@@ -72,3 +72,5 @@ Testing/
  *.csv
  __pycache__/
  
+ .venv/
+ 
