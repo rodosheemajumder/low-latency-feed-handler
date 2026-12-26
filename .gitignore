@@ -74,3 +74,8 @@ Testing/
  
  .venv/
  
+build/
+*.csv
+.venv/
+.DS_Store
+__pycache__/
